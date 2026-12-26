@@ -31,6 +31,11 @@ else if (Returned_products_value > Gross_monthly_sales_revenue)
     errorMessage = "Error: Returned products value cannot exceed gross sales.\n";
 }
 
+else if (Monthly_sales_target <= 0)
+{
+    isValid = false;
+    errorMessage = "Error: Monthly target must be greater than zero.";
+}
 
 
 if (isValid)
