@@ -10,7 +10,7 @@ string errorMessage = "";
 if (isValid)
 {
     decimal NetSales = Gross_monthly_sales_revenue - Returned_products_value;
-    decimal targetAchievement = NetSales / Monthly_sales_target * 100;
+    decimal TargetAchievement = NetSales / Monthly_sales_target * 100;
 
     Console.WriteLine(EmployeeName);
     Console.WriteLine(NetSales);
