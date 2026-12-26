@@ -7,6 +7,37 @@ decimal Monthly_sales_target = 120000m;
 bool isValid = true;
 string errorMessage = "";
 
+if ( basicSalary< 0)
+{
+    isValid = false;
+    errorMessage = "Error: Basic salary cannot be negative.\n";
+}
+
+else if ( Gross_monthly_sales_revenue < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Gross sales cannot be negative.\n";
+}
+
+else if ( Returned_products_value < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot be negative.\n";
+}
+
+else if (Returned_products_value > Gross_monthly_sales_revenue)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot exceed gross sales.\n";
+}
+
+else if (Monthly_sales_target <= 0)
+{
+    isValid = false;
+    errorMessage = "Error: Monthly target must be greater than zero.";
+}
+
+
 if (isValid)
 {
     decimal NetSales = Gross_monthly_sales_revenue - Returned_products_value;
