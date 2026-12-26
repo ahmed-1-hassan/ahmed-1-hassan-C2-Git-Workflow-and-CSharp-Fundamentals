@@ -69,8 +69,12 @@ if (isValid)
     }
      decimal FinalCommission = originalCommission - ReturnPenalty;
 
-    Console.WriteLine(EmployeeName);
-    Console.WriteLine(NetSales);
+    Console.WriteLine("==================================================");
+    Console.WriteLine("SALES REPORT");
+    Console.WriteLine("==================================================");
+    Console.WriteLine($"Employee Name        : {EmployeeName}");
+    Console.WriteLine($"Basic Salary         : {basicSalary:N2} EGP");
+    Console.WriteLine("--------------------------------------------------");
 
 }
 else
