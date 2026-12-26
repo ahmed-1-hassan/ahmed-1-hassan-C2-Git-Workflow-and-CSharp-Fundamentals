@@ -61,6 +61,13 @@ if (isValid)
         commissionRate = 0.08m;
     }
     decimal originalCommission = NetSales * commissionRate;
+    decimal ReturnRate = Returned_products_value / Gross_monthly_sales_revenue * 100;
+    decimal ReturnPenalty = 0m;
+    if (ReturnRate > 10)
+    {
+        ReturnPenalty = originalCommission * 0.5m;
+    }
+     decimal FinalCommission = originalCommission - ReturnPenalty;
 
     Console.WriteLine(EmployeeName);
     Console.WriteLine(NetSales);
