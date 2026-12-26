@@ -1,7 +1,7 @@
 ﻿string EmployeeName = "Mona Adel";
 decimal basicSalary = 8000m;
-decimal Gross_monthly_sales_revenue = 210000m;
-decimal Returned_products_value = 6000m;
+decimal Gross_monthly_sales_revenue = 0m;
+decimal Returned_products_value = 0m;
 decimal Monthly_sales_target = 120000m;
 
 bool isValid = true;
@@ -61,13 +61,22 @@ if (isValid)
         commissionRate = 0.08m;
     }
     decimal originalCommission = NetSales * commissionRate;
-    decimal ReturnRate = Returned_products_value / Gross_monthly_sales_revenue * 100;
+    decimal ReturnRate = 0m;
+    if(Gross_monthly_sales_revenue == 0)
+    {
+        ReturnRate = 0m;
+    }
+    else
+    {
+        ReturnRate = Returned_products_value / Gross_monthly_sales_revenue * 100;
+    }
     decimal ReturnPenalty = 0m;
     if (ReturnRate > 10)
     {
         ReturnPenalty = originalCommission * 0.5m;
     }
      decimal FinalCommission = originalCommission - ReturnPenalty;
+    
 
     Console.WriteLine("==================================================");
     Console.WriteLine("SALES REPORT");
