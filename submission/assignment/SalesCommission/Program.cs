@@ -78,8 +78,15 @@ if (isValid)
     Console.WriteLine($"Gross Monthly Sales Revenue   : {Gross_monthly_sales_revenue:N2} EGP");
     Console.WriteLine($"Returned Products Value       : {Returned_products_value:N2} EGP");
     Console.WriteLine($"Net Sales                     : {NetSales:N2} EGP");
-    Console.WriteLine($"Monthly sales target          : {Monthly_sales_target:N2} %");
+    Console.WriteLine($"Monthly sales target          : {Monthly_sales_target:N2}EGP");
     Console.WriteLine($"Target Achievement            : {TargetAchievement:N2}%");
+    Console.WriteLine($"Return Rate                   : {ReturnRate:N2}%");
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Commission Rate               : {commissionRate*100:0}%");
+    Console.WriteLine($"Original Commission           : {originalCommission:N2} EGP");
+    Console.WriteLine($"Commission Deduction          : {ReturnPenalty:N2} EGP");
+    Console.WriteLine($"Final Commission              : {FinalCommission:N2} EGP");
+
 
 }
 else
