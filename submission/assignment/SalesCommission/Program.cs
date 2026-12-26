@@ -1,7 +1,7 @@
 ﻿string EmployeeName = "Mona Adel";
 decimal basicSalary = 8000m;
-decimal Gross_monthly_sales_revenue = 0m;
-decimal Returned_products_value = 0m;
+decimal Gross_monthly_sales_revenue = 210000m;
+decimal Returned_products_value = 6000m;
 decimal Monthly_sales_target = 120000m;
 
 bool isValid = true;
@@ -76,17 +76,14 @@ if (isValid)
         ReturnPenalty = originalCommission * 0.5m;
     }
      decimal FinalCommission = originalCommission - ReturnPenalty;
-<<<<<<< HEAD
-    
-=======
-     
+         
+
      decimal PerformanceBonus = 0m;
      if (TargetAchievement >= 150 && ReturnRate <= 5)
      {
         PerformanceBonus = 2000m;
      }
      decimal FinalCompensation = basicSalary + FinalCommission + PerformanceBonus;
->>>>>>> feature/bonus
 
     Console.WriteLine("==================================================");
     Console.WriteLine("SALES REPORT");
