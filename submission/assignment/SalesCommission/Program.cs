@@ -76,7 +76,17 @@ if (isValid)
         ReturnPenalty = originalCommission * 0.5m;
     }
      decimal FinalCommission = originalCommission - ReturnPenalty;
+<<<<<<< HEAD
     
+=======
+     
+     decimal PerformanceBonus = 0m;
+     if (TargetAchievement >= 150 && ReturnRate <= 5)
+     {
+        PerformanceBonus = 2000m;
+     }
+     decimal FinalCompensation = basicSalary + FinalCommission + PerformanceBonus;
+>>>>>>> feature/bonus
 
     Console.WriteLine("==================================================");
     Console.WriteLine("SALES REPORT");
@@ -95,7 +105,9 @@ if (isValid)
     Console.WriteLine($"Original Commission           : {originalCommission:N2} EGP");
     Console.WriteLine($"Commission Deduction          : {ReturnPenalty:N2} EGP");
     Console.WriteLine($"Final Commission              : {FinalCommission:N2} EGP");
-
+    Console.WriteLine($"Performance Bonus             : {PerformanceBonus:N2} EGP");
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Final Compensation            : {FinalCompensation:N2} EGP");
 
 }
 else
