@@ -10,25 +10,25 @@ string errorMessage = "";
 if ( basicSalary< 0)
 {
     isValid = false;
-    errorMessage = "Error: Basic salary cannot be negative.\n";
+    errorMessage = "Error: Basic salary cannot be negative.";
 }
 
 else if ( Gross_monthly_sales_revenue < 0)
 {
     isValid = false;
-    errorMessage = "Error: Gross sales cannot be negative.\n";
+    errorMessage = "Error: Gross sales cannot be negative.";
 }
 
 else if ( Returned_products_value < 0)
 {
     isValid = false;
-    errorMessage = "Error: Returned products value cannot be negative.\n";
+    errorMessage = "Error: Returned products value cannot be negative.";
 }
 
 else if (Returned_products_value > Gross_monthly_sales_revenue)
 {
     isValid = false;
-    errorMessage = "Error: Returned products value cannot exceed gross sales.\n";
+    errorMessage = "Error: Returned products value cannot exceed gross sales.";
 }
 
 else if (Monthly_sales_target <= 0)
@@ -113,7 +113,7 @@ if (isValid)
     Console.WriteLine($"Gross Sales                   : {Gross_monthly_sales_revenue:N2} EGP");
     Console.WriteLine($"Returned Products             : {Returned_products_value:N2} EGP");
     Console.WriteLine($"Net Sales                     : {NetSales:N2} EGP");
-    Console.WriteLine($"Monthly Target                : {Monthly_sales_target:N2}EGP");
+    Console.WriteLine($"Monthly Target                : {Monthly_sales_target:N2} EGP");
     Console.WriteLine($"Target Achievement            : {TargetAchievement:N2}%");
     Console.WriteLine($"Return Rate                   : {ReturnRate:N2}%");
     Console.WriteLine("--------------------------------------------------");
