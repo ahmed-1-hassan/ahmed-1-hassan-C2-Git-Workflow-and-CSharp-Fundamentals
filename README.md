@@ -1,2 +1,9 @@
-# ahmed-1-hassan-C2-Git-Workflow-and-CSharp-Fundamentals
-Assignment repo for assignment/1-16 ([C2] Git Workflow and CSharp Fundamentals)
+# Retail Sales Commission System
+
+A console application written in C# that calculates a sales representative's earnings from their sales, and prints a full report showing everything they receive and the rates they achieved.
+
+## How to run
+
+```bash
+dotnet run --project SalesCommission
+```
