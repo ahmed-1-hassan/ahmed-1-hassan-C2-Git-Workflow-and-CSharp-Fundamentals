@@ -5,5 +5,5 @@ A console application written in C# that calculates a sales representative's ear
 ## How to run
 
 ```bash
-dotnet run --project submission/assignment/SalesCommission
+dotnet run --project SalesCommission
 ```
